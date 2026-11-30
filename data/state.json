@@ -2,6 +2,7 @@
   "version": 2,
   "initialized": true,
   "seenPostIds": [
+    "DgV3N9SExyX",
     "DgTSpuRkafn",
     "DgRzebRkc6r",
     "DgQv8ZQk31E",
@@ -200,10 +201,10 @@
     "DdUwE8pk2-P",
     "DdT3bNznztg",
     "DdSK59iE91Q",
-    "DdQooV1EVpd",
-    "DdQd6xrkRv2"
+    "DdQooV1EVpd"
   ],
   "publishedKeys": [
+    "DgV3N9SExyX:resource",
     "DgTSpuRkafn:resource",
     "DgTSpuRkafn:lottery-pool",
     "DgQv8ZQk31E:resource",
@@ -372,5 +373,5 @@
     "DcmaVC4k1YM:resource",
     "DcmyAI2GKma:resource"
   ],
-  "lastSuccessfulCheck": "2026-11-29T17:46:24.685Z"
+  "lastSuccessfulCheck": "2026-11-30T00:08:07.022Z"
 }
