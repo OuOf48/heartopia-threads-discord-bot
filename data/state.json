@@ -2,6 +2,8 @@
   "version": 2,
   "initialized": true,
   "seenPostIds": [
+    "DghHrA4kUmf",
+    "DggKC_3E_Da",
     "DgfAcpWkf2B",
     "Dge35ZlEUQ8",
     "DgdssHbn49O",
@@ -199,11 +201,10 @@
     "DdgGOeXkSzc",
     "DdfCt-gEyuz",
     "DddaLnbkWN_",
-    "DddScIIkR8y",
-    "DdceO5dk0b7",
-    "DdculT-H8jC"
+    "DddScIIkR8y"
   ],
   "publishedKeys": [
+    "DggKC_3E_Da:resource",
     "DgdssHbn49O:resource",
     "DgcmsJSEeic:redemption-code",
     "DgbBfNrkx6I:resource",
@@ -379,5 +380,5 @@
     "DcmaVC4k1YM:resource",
     "DcmyAI2GKma:resource"
   ],
-  "lastSuccessfulCheck": "2026-12-03T11:30:49.565Z"
+  "lastSuccessfulCheck": "2026-12-04T07:52:43.574Z"
 }
