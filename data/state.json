@@ -2,6 +2,8 @@
   "version": 2,
   "initialized": true,
   "seenPostIds": [
+    "DglUGJpIzzo",
+    "DglTsSwo9F9",
     "DgkQeEuEZAh",
     "DgkMV7ZkVlH",
     "DgkLjxVkQsi",
@@ -199,11 +201,12 @@
     "DdkMSxuk8gS",
     "Ddi5lzMkQ8U",
     "DdigpE7kchw",
-    "Ddidpj0kekK",
-    "DdidrNCkdDr",
-    "DdhpASDk8cM"
+    "Ddidpj0kekK"
   ],
   "publishedKeys": [
+    "DglUGJpIzzo:redemption-code",
+    "DglUGJpIzzo:lottery-pool",
+    "DglTsSwo9F9:resource",
     "DgkQeEuEZAh:redemption-code",
     "DgkBPlpkYnd:meteor",
     "Dgivp0LkVkW:resource",
@@ -385,5 +388,5 @@
     "DcmaVC4k1YM:resource",
     "DcmyAI2GKma:resource"
   ],
-  "lastSuccessfulCheck": "2026-12-05T17:10:42.616Z"
+  "lastSuccessfulCheck": "2026-12-05T23:14:12.414Z"
 }
