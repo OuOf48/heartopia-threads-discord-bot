@@ -2,6 +2,7 @@
   "version": 2,
   "initialized": true,
   "seenPostIds": [
+    "Dg575eNn4G5",
     "Dg3VfIgHwwK",
     "Dg0wqIZI8tL",
     "DgyLjwwIxZg",
@@ -200,10 +201,11 @@
     "DdtoG3jn7m_",
     "DdtT5nNnziI",
     "DdskZLRkVAz",
-    "Ddska0VEaC1",
-    "DdsGW5tH44T"
+    "Ddska0VEaC1"
   ],
   "publishedKeys": [
+    "Dg575eNn4G5:resource",
+    "Dg575eNn4G5:meteor",
     "Dg3VfIgHwwK:resource",
     "Dg3VfIgHwwK:meteor",
     "Dg0wqIZI8tL:resource",
@@ -399,5 +401,5 @@
     "DcmaVC4k1YM:resource",
     "DcmyAI2GKma:resource"
   ],
-  "lastSuccessfulCheck": "2026-12-13T13:23:01.179Z"
+  "lastSuccessfulCheck": "2026-12-14T05:01:52.246Z"
 }
