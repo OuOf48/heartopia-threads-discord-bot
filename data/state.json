@@ -2,6 +2,7 @@
   "version": 2,
   "initialized": true,
   "seenPostIds": [
+    "Dg_DxHIHynC",
     "Dg8gQbqH8LB",
     "Dg7T05UEYnK",
     "Dg63A27Ears",
@@ -200,10 +201,10 @@
     "DdyWj6WEftG",
     "DdxFjZnk17s",
     "Ddvn0yEkaLK",
-    "DdvOzcGEXse",
-    "DduffwOk3mV"
+    "DdvOzcGEXse"
   ],
   "publishedKeys": [
+    "Dg_DxHIHynC:resource",
     "Dg8gQbqH8LB:resource",
     "Dg7T05UEYnK:meteor",
     "Dg63A27Ears:redemption-code",
@@ -405,5 +406,5 @@
     "DcmaVC4k1YM:resource",
     "DcmyAI2GKma:resource"
   ],
-  "lastSuccessfulCheck": "2026-12-15T16:46:01.265Z"
+  "lastSuccessfulCheck": "2026-12-16T08:01:40.227Z"
 }
