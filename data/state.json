@@ -2,6 +2,7 @@
   "version": 2,
   "initialized": true,
   "seenPostIds": [
+    "DhTx0-pkfi-",
     "DhRFKZCGMZu",
     "DhQCVVdkUjf",
     "DhPzvPwkeXC",
@@ -200,10 +201,10 @@
     "DeD4PUsERLW",
     "DeC_iLSE_wT",
     "DeAhKq1E-0O",
-    "Dd98ezlkw84",
-    "Dd8qW0oH3Oy"
+    "Dd98ezlkw84"
   ],
   "publishedKeys": [
+    "DhTx0-pkfi-:resource",
     "DhRFKZCGMZu:resource",
     "DhQCVVdkUjf:redemption-code",
     "DhPzvPwkeXC:meteor",
@@ -419,5 +420,5 @@
     "DcmaVC4k1YM:resource",
     "DcmyAI2GKma:resource"
   ],
-  "lastSuccessfulCheck": "2026-12-23T19:56:58.936Z"
+  "lastSuccessfulCheck": "2026-12-24T00:18:17.495Z"
 }
