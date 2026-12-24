@@ -2,6 +2,9 @@
   "version": 2,
   "initialized": true,
   "seenPostIds": [
+    "DhVHKtykRnb",
+    "DhU2b4VkU1-",
+    "DhUr6KFEcFd",
     "DhUgq7XEZnR",
     "DhTx0-pkfi-",
     "DhRFKZCGMZu",
@@ -198,10 +201,7 @@
     "DeHP_w4n2V7",
     "DeFqj8BE0Ux",
     "DeE9sRtn_eZ",
-    "DeENMr3kbsC",
-    "DeD4PUsERLW",
-    "DeC_iLSE_wT",
-    "DeAhKq1E-0O"
+    "DeENMr3kbsC"
   ],
   "publishedKeys": [
     "DhUgq7XEZnR:recipe",
@@ -421,5 +421,5 @@
     "DcmaVC4k1YM:resource",
     "DcmyAI2GKma:resource"
   ],
-  "lastSuccessfulCheck": "2026-12-24T07:24:18.895Z"
+  "lastSuccessfulCheck": "2026-12-24T15:40:50.279Z"
 }
