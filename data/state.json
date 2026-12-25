@@ -2,6 +2,9 @@
   "version": 2,
   "initialized": true,
   "seenPostIds": [
+    "DhX-1aBETGa",
+    "DhXcFBRkfOj",
+    "DhXcGTsEQWd",
     "DhWRBGtn70x",
     "DhVHKtykRnb",
     "DhU2b4VkU1-",
@@ -198,12 +201,11 @@
     "DeLdjEPk50f",
     "DeK0D3Gk6XR",
     "DeIP1OWE8y1",
-    "DeHP-FoH-Zz",
-    "DeHP_w4n2V7",
-    "DeFqj8BE0Ux",
-    "DeE9sRtn_eZ"
+    "DeHP-FoH-Zz"
   ],
   "publishedKeys": [
+    "DhXcFBRkfOj:redemption-code",
+    "DhXcGTsEQWd:redemption-code",
     "DhWRBGtn70x:resource",
     "DhUgq7XEZnR:recipe",
     "DhTx0-pkfi-:resource",
@@ -422,5 +424,5 @@
     "DcmaVC4k1YM:resource",
     "DcmyAI2GKma:resource"
   ],
-  "lastSuccessfulCheck": "2026-12-25T08:58:22.021Z"
+  "lastSuccessfulCheck": "2026-12-25T16:32:59.787Z"
 }
