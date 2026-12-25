@@ -2,6 +2,7 @@
   "version": 2,
   "initialized": true,
   "seenPostIds": [
+    "DhWRBGtn70x",
     "DhVHKtykRnb",
     "DhU2b4VkU1-",
     "DhUr6KFEcFd",
@@ -200,10 +201,10 @@
     "DeHP-FoH-Zz",
     "DeHP_w4n2V7",
     "DeFqj8BE0Ux",
-    "DeE9sRtn_eZ",
-    "DeENMr3kbsC"
+    "DeE9sRtn_eZ"
   ],
   "publishedKeys": [
+    "DhWRBGtn70x:resource",
     "DhUgq7XEZnR:recipe",
     "DhTx0-pkfi-:resource",
     "DhRFKZCGMZu:resource",
@@ -421,5 +422,5 @@
     "DcmaVC4k1YM:resource",
     "DcmyAI2GKma:resource"
   ],
-  "lastSuccessfulCheck": "2026-12-24T21:17:07.049Z"
+  "lastSuccessfulCheck": "2026-12-25T01:23:19.959Z"
 }
