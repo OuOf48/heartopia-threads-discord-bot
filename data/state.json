@@ -2,6 +2,7 @@
   "version": 2,
   "initialized": true,
   "seenPostIds": [
+    "DhbaYZbHwLA",
     "DhaP6UkkWam",
     "DhY0kE-n1hO",
     "DhX-1aBETGa",
@@ -200,10 +201,10 @@
     "DeOrZB1H2UK",
     "DeOpr-UkSUu",
     "DeNZCl1kxuV",
-    "DeLdjEPk50f",
-    "DeK0D3Gk6XR"
+    "DeLdjEPk50f"
   ],
   "publishedKeys": [
+    "DhbaYZbHwLA:resource",
     "DhY0kE-n1hO:resource",
     "DhXcFBRkfOj:redemption-code",
     "DhXcGTsEQWd:redemption-code",
@@ -425,5 +426,5 @@
     "DcmaVC4k1YM:resource",
     "DcmyAI2GKma:resource"
   ],
-  "lastSuccessfulCheck": "2026-12-26T20:51:09.329Z"
+  "lastSuccessfulCheck": "2026-12-27T00:42:15.597Z"
 }
