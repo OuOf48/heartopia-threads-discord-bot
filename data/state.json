@@ -2,6 +2,7 @@
   "version": 2,
   "initialized": true,
   "seenPostIds": [
+    "DhjHgbInx0k",
     "Dhhu-pTkUB9",
     "DhhvCXFET-q",
     "DhgjF6tkUbD",
@@ -200,10 +201,11 @@
     "DeUOrcZDEKf",
     "DeTtj6JkcYf",
     "DeTr91XkRBN",
-    "DeSjYCwk3HX",
-    "DeRXj9Ln2zF"
+    "DeSjYCwk3HX"
   ],
   "publishedKeys": [
+    "DhjHgbInx0k:resource",
+    "DhjHgbInx0k:meteor",
     "Dhhu-pTkUB9:redemption-code",
     "DhhvCXFET-q:redemption-code",
     "DhgjF6tkUbD:resource",
@@ -432,5 +434,5 @@
     "DcmaVC4k1YM:resource",
     "DcmyAI2GKma:resource"
   ],
-  "lastSuccessfulCheck": "2026-12-29T17:57:36.298Z"
+  "lastSuccessfulCheck": "2026-12-29T23:32:35.581Z"
 }
